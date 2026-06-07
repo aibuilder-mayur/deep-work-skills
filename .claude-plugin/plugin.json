@@ -1,0 +1,10 @@
+{
+    "name": "deep-work",
+    "description": "Claude Code skills based on Deep Work by Cal Newport. Frameworks for eliminating shallow work, protecting focus, and producing elite-quality output through deliberate cognitive depth.",
+    "version": "1.0.0",
+    "author": {
+        "name": "Cal Newport"
+    },
+    "repository": "https://github.com/aibuilder-mayur/deep-work-skills",
+    "license": "MIT"
+}

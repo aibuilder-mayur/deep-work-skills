@@ -1,0 +1,16 @@
+{
+    "name": "deep-work",
+    "owner": {
+        "name": "Cal Newport"
+    },
+    "metadata": {
+        "description": "Claude Code skills based on Deep Work by Cal Newport. Frameworks for eliminating shallow work, protecting focus, and producing elite-quality output through deliberate cognitive depth."
+    },
+    "plugins": [
+        {
+            "name": "deep-work",
+            "source": "./",
+            "description": "9 invocable focus-engineering frameworks extracted from Deep Work. Covers Deep Work Mode, Time Blocking, Attention Residue, Productive Meditation, Grand Gestures, and more."
+        }
+    ]
+}
